@@ -25,16 +25,42 @@ const RegisterCompany = () => {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
-      <h2>Company Register</h2>
+    <div className="d-flex align-items-center justify-content-center vh-100 bg-light">
+      <div className="card p-4 shadow-sm" style={{ width: "400px" }}>
+        <h4 className="mb-3">Company Register</h4>
 
-      <input placeholder="Email" onChange={e => setForm({...form, email: e.target.value})} />
-      <input placeholder="Password" type="password" onChange={e => setForm({...form, password: e.target.value})} />
-      <input placeholder="Full Name" onChange={e => setForm({...form, full_name: e.target.value})} />
-      <input placeholder="Company Name" onChange={e => setForm({...form, company_name: e.target.value})} />
+        <form onSubmit={handleSubmit}>
+          <input
+            className="form-control mb-3"
+            placeholder="Email"
+            onChange={(e) => setForm({ ...form, email: e.target.value })}
+          />
 
-      <button type="submit">Register</button>
-    </form>
+          <input
+            type="password"
+            className="form-control mb-3"
+            placeholder="Password"
+            onChange={(e) => setForm({ ...form, password: e.target.value })}
+          />
+
+          <input
+            className="form-control mb-3"
+            placeholder="Full Name"
+            onChange={(e) => setForm({ ...form, full_name: e.target.value })}
+          />
+
+          <input
+            className="form-control mb-3"
+            placeholder="Company Name"
+            onChange={(e) =>
+              setForm({ ...form, company_name: e.target.value })
+            }
+          />
+
+          <button className="btn btn-primary w-100">Register</button>
+        </form>
+      </div>
+    </div>
   );
 };
 
