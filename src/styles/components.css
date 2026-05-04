@@ -1,0 +1,41 @@
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.button {
+  width: 100%;
+  padding: 10px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 500;
+
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.button:hover {
+  background: #1e4ed8;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+.title {
+  margin-bottom: 16px;
+}
+
+.text-muted {
+  color: var(--muted);
+  font-size: 14px;
+}

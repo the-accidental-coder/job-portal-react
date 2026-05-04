@@ -1,0 +1,61 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.centered {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  width: 100%;
+  max-width: 380px;
+
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  justify-content: center;
+  align-items: center;
+}
+
+.gap-20 {
+  gap: 20px;
+}
+
+.card-equal {
+  flex: 1;              /* both cards take equal width */
+  max-width: 400px;     /* prevents over-stretching */
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+
+  /* responsive */
+  /* flex-wrap: wrap;       */
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  align-items: stretch; /* 👈 THIS is key */
+}
